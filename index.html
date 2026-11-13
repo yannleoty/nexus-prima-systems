@@ -3,14 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
 
   <title>Nexus Prima Systems</title>
-
-  <meta
-    name="description"
-    content="Nexus Prima Systems builds focused automation systems for hospitality operations and is developing Nexus Prima AI, a general-purpose intelligence for learning, reasoning, research and everyday work."
-  >
-
+  <meta name="description" content="Nexus Prima Systems develops software and artificial intelligence systems designed to solve real problems and build the technological foundations of the future.">
+  <link rel="canonical" href="https://systems.nexusprima.org/">
   <link rel="icon" type="image/svg+xml" href="logo.svg">
 
   <style>
@@ -24,32 +21,17 @@
       --max-width: 1080px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       background: var(--background);
       color: var(--text);
       font-family: Arial, Helvetica, sans-serif;
       line-height: 1.6;
     }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(100% - 40px, var(--max-width));
-      margin: 0 auto;
-    }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 2px solid var(--red); outline-offset: 5px; }
+    .container { width: min(100% - 40px, var(--max-width)); margin: 0 auto; }
 
     header {
       position: sticky;
@@ -59,7 +41,6 @@
       border-bottom: 1px solid var(--border);
       backdrop-filter: blur(12px);
     }
-
     nav {
       min-height: 80px;
       display: flex;
@@ -67,45 +48,16 @@
       justify-content: space-between;
       gap: 24px;
     }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .symbol { width: 40px; height: 40px; flex: 0 0 auto; }
+    .wordmark { font-size: 0.9rem; letter-spacing: 0.28rem; white-space: nowrap; }
+    .wordmark span { color: var(--red); }
+    .nav-link { color: var(--muted); font-size: 0.9rem; }
+    .nav-link:hover { color: var(--text); }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .symbol {
-      width: 40px;
-      height: 40px;
-      flex: 0 0 auto;
-    }
-
-    .wordmark {
-      font-size: 0.9rem;
-      letter-spacing: 0.28rem;
-      white-space: nowrap;
-    }
-
-    .wordmark span {
-      color: var(--red);
-    }
-
-    .nav-link {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    section {
-      padding: 84px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero {
-      min-height: calc(88vh - 80px);
-      display: flex;
-      align-items: center;
-    }
-
+    section { padding: 84px 0; border-bottom: 1px solid var(--border); }
+    section[id] { scroll-margin-top: 90px; }
+    .hero { min-height: calc(88vh - 80px); display: flex; align-items: center; }
     .eyebrow {
       color: var(--red);
       font-size: 0.75rem;
@@ -114,15 +66,13 @@
       text-transform: uppercase;
       margin-bottom: 24px;
     }
-
     h1 {
-      max-width: 850px;
-      font-size: clamp(3rem, 8vw, 6.8rem);
+      max-width: 1000px;
+      font-size: clamp(2.7rem, 7.5vw, 6.8rem);
       line-height: 0.98;
       letter-spacing: -0.06em;
       font-weight: 500;
     }
-
     h2 {
       max-width: 780px;
       font-size: clamp(2rem, 5vw, 3.8rem);
@@ -131,94 +81,47 @@
       font-weight: 500;
       margin-bottom: 28px;
     }
-
     h3 {
-      font-size: 1.1rem;
-      margin-bottom: 10px;
+      font-size: clamp(1.65rem, 3vw, 2.4rem);
+      line-height: 1.15;
+      letter-spacing: -0.035em;
+      font-weight: 500;
+      margin-bottom: 18px;
     }
-
-    p {
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-
-    .intro {
-      max-width: 760px;
-    }
-
-    .hero-copy {
-      max-width: 710px;
-      margin-top: 32px;
-      font-size: 1.2rem;
-    }
-
+    p { color: var(--muted); font-size: 1.05rem; }
+    .hero-copy { max-width: 710px; margin-top: 32px; font-size: 1.2rem; }
     .button {
       display: inline-flex;
-      margin-top: 36px;
+      margin-top: 30px;
       padding: 15px 22px;
       border: 1px solid var(--red);
       color: white;
       font-weight: 700;
-      transition: 0.2s ease;
+      transition: background 0.2s ease;
     }
-
-    .button:hover {
-      background: var(--red);
-    }
-
-    .process {
-      margin-top: 34px;
-      color: var(--text);
-      font-size: 0.95rem;
-      letter-spacing: 0.08rem;
-      text-transform: uppercase;
-    }
-
-    .grid {
+    .button:hover { background: var(--red); }
+    .products-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: 1fr 1fr;
       gap: 1px;
       margin-top: 42px;
       background: var(--border);
       border: 1px solid var(--border);
     }
-
-    .card {
-      min-height: 170px;
-      padding: 30px;
+    .product {
+      min-height: 280px;
+      padding: 36px;
       background: var(--surface);
     }
+    .product p { max-width: 440px; }
+    .links-section { padding: 38px 0; }
+    .links { display: flex; flex-wrap: wrap; gap: 24px; }
+    .text-link { padding-bottom: 4px; border-bottom: 1px solid var(--red); }
+    .text-link:hover { color: var(--red); }
 
-    .links-section {
-      padding: 38px 0;
-    }
-
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 24px;
-    }
-
-    .text-link {
-      padding-bottom: 4px;
-      border-bottom: 1px solid var(--red);
-    }
-
-    footer {
-      padding: 50px 0;
-    }
-
-    .footer-content {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 34px;
-    }
-
-    .footer-copy {
-      margin-top: 12px;
-      font-size: 0.9rem;
-    }
-
+    footer { padding: 50px 0; }
+    .footer-content { display: grid; grid-template-columns: 1fr; gap: 34px; }
+    .footer-copy { margin-top: 12px; font-size: 0.9rem; }
     .legal {
       padding-top: 26px;
       border-top: 1px solid var(--border);
@@ -226,220 +129,89 @@
       font-size: 0.78rem;
       line-height: 1.7;
     }
-
-    .legal strong {
-      color: #9a9aa0;
-      font-weight: 600;
-    }
+    .legal strong { color: #9a9aa0; font-weight: 600; }
 
     @media (max-width: 700px) {
-      nav {
-        min-height: 72px;
-      }
-
-      .wordmark {
-        font-size: 0.7rem;
-        letter-spacing: 0.15rem;
-      }
-
-      .nav-link {
-        display: none;
-      }
-
-      section {
-        padding: 68px 0;
-      }
-
-      .hero {
-        min-height: calc(82vh - 72px);
-      }
-
-      .grid {
-        grid-template-columns: 1fr;
-      }
-
-      .links-section {
-        padding: 30px 0;
-      }
-
-      .process {
-        line-height: 1.9;
-      }
+      nav { min-height: 72px; }
+      .wordmark { font-size: 0.7rem; letter-spacing: 0.15rem; }
+      .nav-link { display: none; }
+      section { padding: 68px 0; }
+      section[id] { scroll-margin-top: 82px; }
+      .hero { min-height: calc(82vh - 72px); }
+      .products-grid { grid-template-columns: 1fr; }
+      .product { min-height: 0; padding: 30px; }
+      .links-section { padding: 30px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .button { transition: none; }
     }
   </style>
 </head>
 
-<body>
-
+<body id="top">
   <header>
     <nav class="container">
       <a class="brand" href="#top" aria-label="Nexus Prima Systems home">
-
-        <img
-          class="symbol"
-          src="logo.svg"
-          role="img"
-          aria-label="Nexus Prima symbol"
-          alt="Nexus Prima symbol"
-        >
-
-        <div class="wordmark">
-          NEXUS <span>PRIMA</span> SYSTEMS
-        </div>
+        <img class="symbol" src="logo.svg" alt="Nexus Prima symbol">
+        <div class="wordmark">NEXUS <span>PRIMA</span> SYSTEMS</div>
       </a>
-
-      <a class="nav-link" href="#contact">
-        Request a pilot
-      </a>
+      <a class="nav-link" href="#products">Our Products</a>
     </nav>
   </header>
 
-  <main id="top">
-
+  <main>
     <section class="hero">
       <div class="container">
-        <div class="eyebrow">
-          Nexus Prima Systems
-        </div>
-
-        <h1>
-          Practical systems for real operations.
-        </h1>
-
+        <div class="eyebrow">Nexus Prima Systems</div>
+        <h1>Software and Artificial Intelligence.</h1>
         <p class="hero-copy">
-          Nexus Prima Systems builds focused automation systems for hospitality
-          operations and is developing Nexus Prima AI, a general-purpose
-          intelligence for learning, reasoning, research and everyday work.
+          We develop software and artificial intelligence systems designed to solve
+          real problems and build the technological foundations of the future.
         </p>
-
-        <a class="button" href="#contact">
-          Request a pilot
-        </a>
       </div>
     </section>
 
-    <section>
+    <section id="products">
       <div class="container">
-        <div class="eyebrow">
-          Hotel Enquiry Assistant
-        </div>
-
-        <div class="intro">
-          <h2>
-            Handle hotel enquiries faster, without removing human control.
-          </h2>
-
-          <p>
-            Incoming enquiries are analysed and structured automatically. The system prepares a draft response for staff review and records the enquiry in a structured log.
-          </p>
-
-          <div class="process">
-            ANALYSE → STRUCTURE → DRAFT → RECORD → STAFF REVIEW
-          </div>
-        </div>
-
-        <div class="grid">
-          <article class="card">
-            <h3>
-              Understand enquiries
-            </h3>
-
-            <p>
-              Identifies relevant requests and extracts the important details.
-            </p>
+        <h2>Our Products</h2>
+        <div class="products-grid">
+          <article class="product">
+            <h3>Nexus Prima AI</h3>
+            <p>General-purpose intelligence for learning, reasoning, research and work.</p>
+            <a class="button" href="https://ai.nexusprima.org/">Explore Nexus Prima AI.</a>
           </article>
 
-          <article class="card">
-            <h3>
-              Prepare responses
-            </h3>
-
+          <article class="product">
+            <h3>In Development</h3>
             <p>
-              Creates a contextual draft for staff review.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>
-              Keep records
-            </h3>
-
-            <p>
-              Logs enquiries consistently for operational follow-up.
+              We are developing new software products and technologies.
+              Further information will be announced as development progresses.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="links-section">
+    <section class="links-section" aria-label="Related links">
       <div class="container">
         <div class="links">
-
-          <a
-            class="text-link"
-            href="https://nexusprima.org"
-          >
-            Visit Nexus Prima
-          </a>
-
-          <a
-            class="text-link"
-            href="https://ai.nexusprima.org"
-          >
-            Explore Nexus Prima AI
-          </a>
-
+          <a class="text-link" href="https://nexusprima.org/">Visit Nexus Prima</a>
+          <a class="text-link" href="mailto:contact@nexusprima.org">Contact</a>
         </div>
       </div>
     </section>
-
-    <section id="contact">
-      <div class="container">
-        <div class="eyebrow">
-          Request a pilot
-        </div>
-
-        <h2>
-          Put the Hotel Enquiry Assistant into a real operational environment.
-        </h2>
-
-        <div class="intro">
-          <p>
-            We are inviting independent hotels to participate in early pilot deployments and help refine the system in real operational environments.
-          </p>
-        </div>
-
-        <a
-          class="button"
-          href="mailto:contact@nexusprima.org?subject=Nexus%20Prima%20Systems%20Pilot"
-        >
-          Request a pilot
-        </a>
-      </div>
-    </section>
-
   </main>
 
   <footer>
     <div class="container footer-content">
-
       <div>
-        <div class="wordmark">
-          NEXUS <span>PRIMA</span> SYSTEMS
-        </div>
-
+        <div class="wordmark">NEXUS <span>PRIMA</span> SYSTEMS</div>
+        <p class="footer-copy">Software and Artificial Intelligence.</p>
         <p class="footer-copy">
-          Practical systems for real operations.
-        </p>
-
-        <p class="footer-copy">
-          <a href="mailto:contact@nexusprima.org">
-            contact@nexusprima.org
-          </a>
+          <a href="mailto:contact@nexusprima.org">contact@nexusprima.org</a>
         </p>
       </div>
-
       <div class="legal">
         <strong>NEXUS PRIMA SYSTEMS LIMITED</strong><br>
         Registered in England and Wales · Company No. 17391280<br>
@@ -447,9 +219,7 @@
         London W1W 5PF, United Kingdom<br><br>
         © 2026 Nexus Prima Systems Limited. All rights reserved.
       </div>
-
     </div>
   </footer>
-
 </body>
 </html>
